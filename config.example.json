@@ -1,0 +1,16 @@
+{
+  "twitch": {
+    "clientId": "",
+    "clientSecret": "",
+    "login": "имя_канала_на_twitch"
+  },
+  "telegram": {
+    "token": "123456789:AA...токен_от_BotFather",
+    "chatId": 0
+  },
+  "pollIntervalSeconds": 60,
+  "notifyOnEnd": false,
+  "useThumbnail": true,
+  "sendStartupMessage": false,
+  "proxyUrl": ""
+}
