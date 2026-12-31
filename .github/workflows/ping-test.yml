@@ -9,4 +9,4 @@ jobs:
   ping:
     runs-on: ubuntu-latest
     steps:
-      - run: echo "schedule works: $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+      - run: 'echo "schedule works: $(date -u +%Y-%m-%dT%H:%M:%SZ)"'
